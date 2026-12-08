@@ -1,4 +1,4 @@
-# Password Strength & Leak Auditor
+# Password Strength & Leak Auditor with a high-entropy password generator
 
 A Python command-line security utility that evaluates password resilience, checks credentials against known data breaches using privacy-preserving `k-anonymity`, and generates cryptographically strong passwords.
 
