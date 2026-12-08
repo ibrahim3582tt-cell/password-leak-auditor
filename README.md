@@ -63,22 +63,30 @@ Neither the plain-text password nor the complete SHA-1 hash ever leaves the user
 
 ```text
 === Password Strength & Leak Auditor ===
-1. Audit a password
-2. Generate a strong password
-Choose an option: 1
+1. Audit an existing password
+2. Generate a high-entropy password
+3. Exit
+Choose an option (1-3): 1
 
-Enter a password to audit (input hidden): ********
+Enter password to audit (input hidden): 
 
-Strength Score: 2/6
-Suggestions to improve:
-  - Add at least one uppercase letter.
-  - Add at least one special character.
-  - Avoid predictable words or keyboard patterns (e.g., qwerty).
+Auditing...
 
-Checking Have I Been Pwned database via k-anonymity...
-WARNING: Found in 1,843,210 known data breaches! Do not use this password.
+[Strength Results]
+Rating:  Very Weak
+Length:  11 characters
+Entropy: 36.96 bits
+
+[Breach Check]
+WARNING: Found in 14 data breaches! Do not use this password.
+
+[Recommendations]
+- Change this password immediately.
+- Add uppercase letters.
+- Make it at least 12 characters long.
+- Contains predictable sequence ('qwerty').
+- Contains a predictable year.
 ```
-*(Tip: Replace this block with a direct copy-paste from your own terminal output so recruiters see your exact CLI layout.)*
 
 ---
 
@@ -92,5 +100,5 @@ WARNING: Found in 1,843,210 known data breaches! Do not use this password.
 
 ## Author
 
-**[Your Full Name]**  
-Aspiring Software Engineer | [LinkedIn](https://linkedin.com[your-profile])
+**Ibrahim Salad**  
+Aspiring Software Engineer | [LinkedIn](https://linkedin.com/in/ibrahim-salad-a47142455/)
