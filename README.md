@@ -43,8 +43,8 @@ Neither the plain-text password nor the complete SHA-1 hash ever leaves the user
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.comibrahim3582tt-cell/auditor.py.git
-   cd auditor.py
+   git clone https://github.com/ibrahim3582tt-cell/password-leak-auditor.git
+   cd password-leak-auditor
    ```
 
 2. **Install dependencies:**
