@@ -27,7 +27,7 @@ Neither the plain-text password nor the complete SHA-1 hash ever leaves the user
 ## Tech Stack
 
 - **Language:** Python 3.x
-- **Libraries:** `hashlib`, `requests`, `re`, `getpass`, `secrets` / `random` *(adjust to match your imports)*
+- **Libraries:** `hashlib`, `requests`, `re`, `getpass`, `secrets` / `random`, `string`, `math`
 - **External API:** Have I Been Pwned Pwned Passwords API v3
 - **Version Control:** Git & GitHub
 
@@ -43,8 +43,8 @@ Neither the plain-text password nor the complete SHA-1 hash ever leaves the user
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com[your-username]/[repo-name].git
-   cd [repo-name]
+   git clone https://github.com[ibrahim3582tt-cell]/[password-leak-auditor].git
+   cd [password-leak-auditor]
    ```
 
 2. **Install dependencies:**
@@ -92,7 +92,6 @@ WARNING: Found in 14 data breaches! Do not use this password.
 
 ## Future Improvements
 
-- [ ] Add **Shannon entropy** bit-strength calculations alongside rule-based scoring.
 - [ ] Write automated unit tests using `pytest` for edge cases and pattern checks.
 - [ ] Build a lightweight desktop GUI (Tkinter) or local web interface (Flask).
 
